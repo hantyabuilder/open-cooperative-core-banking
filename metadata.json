@@ -1,0 +1,7 @@
+{
+  "name": "open-cooperative-core-banking",
+  "description": "v1.0 Microfinance & Credit Union / Cooperative Core Banking System (Temenos / Fineract alternative)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
